@@ -72,6 +72,17 @@
     - moaxcp@gmail.com
   licenses:
     - MIT
+- repo: nix_stable_26_11
+  srcname: jbake
+  visiblename: jbake
+  version: 2.7.0
+  origversion: null
+  status: newest
+  summary: Java based, open source, static site/blog generator for developers & designers
+  maintainers:
+    - moaxcp@gmail.com
+  licenses:
+    - MIT
 - repo: nix_unstable
   srcname: jbake
   visiblename: jbake
