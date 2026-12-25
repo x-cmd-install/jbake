@@ -1,3 +1,10 @@
+- repo: homebrew
+  srcname: jbake
+  visiblename: jbake
+  version: 2.7.0
+  origversion: null
+  status: newest
+  summary: Java based static site/blog generator
 - repo: aur
   srcname: jbake
   binname: jbake
@@ -10,13 +17,6 @@
     - fallback-mnt-aur@repology
   licenses:
     - MIT
-- repo: homebrew
-  srcname: jbake
-  visiblename: jbake
-  version: 2.7.0
-  origversion: null
-  status: newest
-  summary: Java based static site/blog generator
 - repo: nix_stable_24_05
   srcname: jbake
   visiblename: jbake
@@ -92,5 +92,17 @@
   summary: Java based, open source, static site/blog generator for developers & designers
   maintainers:
     - moaxcp@gmail.com
+  licenses:
+    - MIT
+- repo: vaur
+  srcname: jbake
+  binname: jbake
+  visiblename: jbake
+  version: 2.6.7
+  origversion: 2.6.7-1
+  status: outdated
+  summary: JBake is a Java based, open source, static site/blog generator for developers & designers
+  maintainers:
+    - fallback-mnt-vaur@repology
   licenses:
     - MIT
