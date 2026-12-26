@@ -48,22 +48,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 1,162 · **Forks**: 327 · **Open issues**: 439 · **Contributors**: 62
+- **Stars**: 1,162 · **Forks**: 328 · **Open issues**: 439 · **Contributors**: 62
 
 ## Totals (cumulative)
 
-- **Releases**: 25 · **Merged PRs**: 271 · **Open PRs**: 24 · **Closed issues**: 294 · **Open issues**: 145 · **Commits**: 1335
+- **Releases**: 25 · **Merged PRs**: 271 · **Open PRs**: 25 · **Closed issues**: 294 · **Open issues**: 145 · **Commits**: 1335
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-25 | 0 | 0 | 0 | 0 | 0 | 0 |
-| last60d | 2026-10-26 | 0 | 0 | 0 | 0 | 0 | 0 |
-| 90d | 2026-09-26 | 0 | 0 | 0 | 0 | 0 | 0 |
-| last180d | 2026-06-28 | 0 | 0 | 1 | 0 | 0 | 0 |
-| 360d | 2025-12-30 | 1 | 0 | 3 | 0 | 3 | 0 |
-| last720d | 2025-01-04 | 2 | 2 | 7 | 3 | 4 | 9 |
+| 30d | 2026-11-26 | 0 | 0 | 1 | 0 | 0 | 0 |
+| last60d | 2026-10-27 | 0 | 0 | 1 | 0 | 0 | 0 |
+| 90d | 2026-09-27 | 0 | 0 | 1 | 0 | 0 | 0 |
+| last180d | 2026-06-29 | 0 | 0 | 2 | 0 | 0 | 0 |
+| 360d | 2025-12-31 | 0 | 0 | 4 | 0 | 3 | 0 |
+| last720d | 2025-01-05 | 2 | 2 | 8 | 3 | 4 | 9 |
 
 ## Release assets
 
@@ -96,4 +96,4 @@ Install metadata for jbake lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261225.yml` · 2026-12-25T05:45:45Z._
+_Snapshot: `data/card/261226.yml` · 2026-12-26T05:40:23Z._
